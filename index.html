@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kerala — AI for Everyone</title>
+
+  <!-- Font (online) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader" role="banner">
+    <div class="container header-row">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">AI</div>
+        <div class="brand-text">
+          <h1>Kerala · AI for Everyone</h1>
+          <p class="muted">A statewide initiative to democratize AI literacy.</p>
+        </div>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="#participate">Participate</a>
+        <a href="#how-ai">How AI Helped</a>
+        <a href="#partners">Partner</a>
+      </nav>
+
+      <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV (hidden by default) -->
+  <div id="mobileNav" class="mobile-nav" aria-hidden="true">
+    <a href="#participate" class="mobile-link">Participate</a>
+    <a href="#how-ai" class="mobile-link">How AI Helped</a>
+    <a href="#partners" class="mobile-link">Partner</a>
+  </div>
+
+  <!-- MAIN -->
+  <main class="container" id="main" role="main">
+
+    <!-- HERO (polished with SVG decorations + hero image) -->
+    <section class="hero" id="home" aria-label="Hero">
+      <!-- decorative SVG backgrounds (animated) -->
+      <div class="hero-decor" aria-hidden="true">
+        <!-- Kerala wave SVG -->
+        <svg class="wave-svg" viewBox="0 0 1200 260" preserveAspectRatio="none" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="g1" x1="0%" x2="100%">
+              <stop offset="0%" stop-color="#0b2a1e" stop-opacity="0.85"/>
+              <stop offset="100%" stop-color="#063027" stop-opacity="0.72"/>
+            </linearGradient>
+            <filter id="blurme"><feGaussianBlur stdDeviation="20" /></filter>
+          </defs>
+          <path d="M0,120 C200,200 400,40 600,120 C800,200 1000,60 1200,120 L1200,260 L0,260 Z" fill="url(#g1)" opacity="0.25" filter="url(#blurme)">
+            <animate attributeName="d"
+              dur="12s"
+              repeatCount="indefinite"
+              values="
+                M0,120 C200,200 400,40 600,120 C800,200 1000,60 1200,120 L1200,260 L0,260 Z;
+                M0,140 C200,60 400,200 600,140 C800,80 1000,220 1200,140 L1200,260 L0,260 Z;
+                M0,120 C200,200 400,40 600,120 C800,200 1000,60 1200,120 L1200,260 L0,260 Z"/>
+          </path>
+        </svg>
+
+        <!-- AI circuit overlay SVG -->
+        <svg class="circuit-svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="glow" x1="0" x2="1"><stop offset="0" stop-color="#17d47a"/><stop offset="1" stop-color="#58ffc9"/></linearGradient>
+            <filter id="gblur"><feGaussianBlur stdDeviation="6" result="blur1"/></filter>
+          </defs>
+
+          <g stroke="url(#glow)" stroke-opacity="0.12" stroke-width="1.2" fill="none" filter="url(#gblur)">
+            <path d="M80 120 L200 85 L340 140 L480 95" />
+            <path d="M140 240 L260 200 L420 260 L560 220" />
+            <path d="M220 40 L360 10 L520 60 L660 30" />
+          </g>
+
+          <g>
+            <circle cx="80" cy="120" r="3.8" fill="#17d47a" opacity="0.95" />
+            <circle cx="340" cy="140" r="4.8" fill="#58ffc9" opacity="0.95" />
+            <circle cx="480" cy="95" r="3.6" fill="#17d47a" opacity="0.95" />
+            <circle cx="560" cy="220" r="3.6" fill="#58ffc9" opacity="0.95" />
+            <circle cx="520" cy="60" r="3.6" fill="#17d47a" opacity="0.95" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- main hero content -->
+      <div class="hero-inner">
+        <h2 class="hero-title">Build. Learn. Create — Anyone from Kerala can participate</h2>
+        <p class="hero-sub muted">Empowering communities across Kerala to become creators, not just consumers of AI.</p>
+
+        <div class="hero-cta">
+          <a class="btn primary" href="#participate">Participate Now</a>
+          <a class="btn ghost" href="campaign.pdf" download>Download Campaign PDF</a>
+        </div>
+      </div>
+
+      <!-- hero image with circuit overlay -->
+      <div class="hero-visual hero-bg-kerala" aria-hidden="true">
+        <div class="circuit-overlay" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="card reveal" id="why">
+      <h3>Why Kerala Needs AI Literacy</h3>
+      <ul>
+        <li>Kerala can become a global model for equitable AI education.</li>
+        <li>Empowering Keralites to become creators and innovators.</li>
+        <li>Raising awareness about misinformation and deepfakes.</li>
+      </ul>
+    </section>
+
+    <!-- HEAD • HAND • HEART -->
+    <section class="card reveal">
+      <h3>Head • Hand • Heart</h3>
+      <p>
+        <strong>Head:</strong> Understand AI. <strong>Hand:</strong> Build with AI tools. <strong>Heart:</strong> Share and mentor.
+      </p>
+    </section>
+
+    <!-- WHO -->
+    <section class="card groups reveal">
+      <h3>Who This Is For</h3>
+      <div class="grid">
+        <article class="tile">
+          <h4>KuttyMakers (10–17)</h4>
+          <p>Hands-on: Scratch, Teachable Machine, pattern games and fun experiments to learn AI basics.</p>
+        </article>
+
+        <article class="tile">
+          <h4>Young Makers</h4>
+          <p>College students and early professionals — hackathons, GenAI projects, study jams.</p>
+        </article>
+
+        <article class="tile">
+          <h4>Friends of the Movement</h4>
+          <p>Educators, community leaders, parents and seniors — learn AI's societal impact and spotting misinformation.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PARTICIPATE FORM (local preview) -->
+    <section id="participate" class="card reveal">
+      <h3>Participate — Submit Your Entry (Local Preview)</h3>
+      <p class="muted">This saves a preview to your browser. For the contest include your hosted website link and GitHub repo in the final submission.</p>
+
+      <form id="entryForm" class="form" aria-label="Entry form">
+        <div class="form-grid">
+          <input id="name" placeholder="Your name *" required>
+          <input id="email" placeholder="Email *" required>
+          <input id="role" placeholder="Student / Designer / Developer / Artist">
+          <input id="link" placeholder="Project link (GitHub / live site) *" required>
+        </div>
+
+        <textarea id="howai" placeholder="How AI helped you (tools + prompts) *" required></textarea>
+
+        <div class="form-row">
+          <button type="submit" class="btn primary">Save Preview</button>
+          <button type="button" id="clearBtn" class="btn ghost">Clear</button>
+        </div>
+      </form>
+
+      <div id="entries" class="entries" aria-live="polite"></div>
+    </section>
+
+    <!-- HOW AI HELPED -->
+    <section id="how-ai" class="card reveal">
+      <h3>How AI Helped Me Build This Website</h3>
+      <p>I used AI tools (ChatGPT for copy & prompts, code completion for HTML/CSS, minor image editing) to plan and build this site. I saved prompts and notes as part of my submission.</p>
+
+      <details>
+        <summary>Example prompts</summary>
+        <ul>
+          <li>"Write a short hero heading inviting Kerala residents to an AI challenge."</li>
+          <li>"Create a beginner-friendly one-page HTML + CSS event site layout."</li>
+        </ul>
+      </details>
+    </section>
+
+    <!-- PARTNERS -->
+    <section id="partners" class="card reveal">
+      <h3>Partner With Us</h3>
+      <p>Knowledge partners, community hosts, media & outreach — help us scale AI literacy across Kerala.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="card footer reveal">
+      <p>Kerala — AI for Everyone • Built with AI assistance.</p>
+      <p class="muted">#KeralaAICampaign</p>
+    </footer>
+  </main>
+
+  <!-- SCRIPT: mobile nav, local form storage & reveal animation -->
+  <script>
+    (function(){
+      // mobile nav
+      const hamb = document.getElementById('hamburger');
+      const mobileNav = document.getElementById('mobileNav');
+      hamb.addEventListener('click', () => {
+        const open = hamb.getAttribute('aria-expanded') === 'true';
+        hamb.setAttribute('aria-expanded', String(!open));
+        mobileNav.style.display = open ? 'none' : 'block';
+      });
+
+      // header shrink
+      const header = document.getElementById('siteHeader');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 60) header.classList.add('shrink'); else header.classList.remove('shrink');
+      });
+
+      // reveal on scroll
+      const reveals = document.querySelectorAll('.reveal');
+      function onScrollReveal(){
+        for (const el of reveals) {
+          const bounds = el.getBoundingClientRect();
+          if (bounds.top < window.innerHeight - 80) el.classList.add('enter');
+        }
+      }
+      onScrollReveal();
+      window.addEventListener('scroll', onScrollReveal);
+
+      // local form preview
+      const form = document.getElementById('entryForm');
+      const entriesEl = document.getElementById('entries');
+      const clearBtn = document.getElementById('clearBtn');
+
+      function renderEntries(){
+        const items = JSON.parse(localStorage.getItem('ka_entries') || '[]');
+        if (!items.length) { entriesEl.innerHTML = '<p class="muted">No saved previews yet.</p>'; return; }
+        entriesEl.innerHTML = items.map(e => `
+          <div class="entry">
+            <div><strong>${e.name}</strong> — ${e.role || ''}</div>
+            <div class="entry-link"><a href="${e.link}" target="_blank" rel="noreferrer">${e.link}</a></div>
+            <div class="entry-how">${(e.howai||'').replace(/\n/g,'<br>')}</div>
+          </div>
+        `).join('');
+      }
+
+      form.addEventListener('submit', (ev) => {
+        ev.preventDefault();
+        const data = {
+          name: document.getElementById('name').value.trim(),
+          email: document.getElementById('email').value.trim(),
+          role: document.getElementById('role').value.trim(),
+          link: document.getElementById('link').value.trim(),
+          howai: document.getElementById('howai').value.trim(),
+          created: new Date().toISOString()
+        };
+        if (!data.name || !data.email || !data.link || !data.howai) { alert('Please complete required fields.'); return; }
+        const items = JSON.parse(localStorage.getItem('ka_entries') || '[]');
+        items.unshift(data);
+        localStorage.setItem('ka_entries', JSON.stringify(items));
+        renderEntries();
+        form.reset();
+        alert('Preview saved locally. Include your live & GitHub links for the contest.');
+      });
+
+      clearBtn.addEventListener('click', () => { if (confirm('Clear saved previews?')) { localStorage.removeItem('ka_entries'); renderEntries(); } });
+      renderEntries();
+    })();
+  </script>
+</body>
+</html>
